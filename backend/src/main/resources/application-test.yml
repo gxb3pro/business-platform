@@ -1,0 +1,4 @@
+app:
+  bootstrap-admin:
+    email: admin@harbourops.local
+    password: test-only-not-a-real-password
